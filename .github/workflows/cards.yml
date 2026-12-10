@@ -23,7 +23,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=zarishnasir123&show_icons=true&include_all_commits=true&custom_title=GitHub Activity&${{ env.THEME }}
+          options: username=zarishnasir123&show_icons=true&include_all_commits=true&hide=stars,issues,contribs&show=prs_merged&custom_title=GitHub Activity&${{ env.THEME }}
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -31,7 +31,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=zarishnasir123&layout=donut&langs_count=6&hide=HTML,CSS&custom_title=Languages&${{ env.THEME }}
+          options: username=zarishnasir123&layout=donut&langs_count=6&hide=HTML,CSS,PowerShell,PLpgSQL&size_weight=0.5&count_weight=0.5&custom_title=Languages&${{ env.THEME }}
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
