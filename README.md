@@ -9,182 +9,90 @@
 
 ## About
 
-I'm a Software Engineering graduate (GIFT University, 2026) focused on backend development with Python, Django and PostgreSQL. I design relational schemas, build JSON APIs with authentication and project-level permissions, and write business workflows that stay correct when two requests arrive at once.
+I'm Zarish Nasir, a Software Engineering graduate (GIFT University, 2026) and Backend Developer focused on Python, Django and PostgreSQL.
 
-I started out building React and Node.js applications, so I know what a frontend needs from an API. I've since moved my focus to the backend, and I'm going deeper into database performance, testing and system design.
+I build secure APIs, design relational databases, and implement reliable business workflows with a strong focus on authentication, data integrity, concurrency and database performance.
 
-**Open to junior Backend, Python or Django roles and internships.**
+I'm particularly interested in backend architecture, system design and scalable software systems. I learn by building, testing and deploying complete applications.
 
----
+**Open to Backend Developer, Python Developer, Django Developer and Associate Software Engineer opportunities.**
 
-## Featured backend projects
+## Core stack
 
-### [BugNova](https://github.com/zarishnasir123/bugnova): bug triage and release readiness system
+![Python](https://img.shields.io/badge/Python-1e293b?style=for-the-badge&logo=python&logoColor=FFD43B)
+![Django](https://img.shields.io/badge/Django-1e293b?style=for-the-badge&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e293b?style=for-the-badge&logo=postgresql&logoColor=6DA6E8)
+![SQL](https://img.shields.io/badge/SQL-1e293b?style=for-the-badge&logo=postgresql&logoColor=a5b4fc)
+![REST APIs](https://img.shields.io/badge/REST_APIs-1e293b?style=for-the-badge&logo=openapiinitiative&logoColor=86E35B)
+![Git](https://img.shields.io/badge/Git-1e293b?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-1e293b?style=for-the-badge&logo=github&logoColor=white)
 
-A Django and PostgreSQL backend that moves bugs through triage, development and independent QA, and only lets a release ship when every bug in it has a verified fix.
-
-[Live app](https://zarish-nasir12.alwaysdata.net/bugnova/) · [Swagger API docs](https://zarish-nasir12.alwaysdata.net/bugnova/api/docs/) · [Source](https://github.com/zarishnasir123/bugnova)
-
-![Python](https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=FFD43B)
-![Django](https://img.shields.io/badge/Django-1e293b?style=flat-square&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e293b?style=flat-square&logo=postgresql&logoColor=6DA6E8)
+**Also used**<br/>
 ![JWT](https://img.shields.io/badge/JWT-1e293b?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![OpenAPI](https://img.shields.io/badge/OpenAPI-1e293b?style=flat-square&logo=openapiinitiative&logoColor=86E35B)
-![React](https://img.shields.io/badge/React_+_TypeScript-1e293b?style=flat-square&logo=react&logoColor=61DAFB)
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/zarishnasir123/bugnova"><img src="https://raw.githubusercontent.com/zarishnasir123/bugnova/main/docs/screenshots/project-overview.png" alt="BugNova project overview with issue totals and trend charts" /></a>
-</td>
-<td width="50%" valign="top">
-<ul>
-<li><b>Controlled workflow:</b> five bug states, role-checked transitions and an audit event for every change</li>
-<li><b>Concurrency-safe:</b> <code>select_for_update()</code> row locks inside transactions, with stale QA decisions rejected by <code>409</code></li>
-<li><b>Release gate:</b> one aggregate query returns readiness and a coded list of blockers</li>
-<li><b>Secure auth:</b> 15-minute access tokens, rotating refresh tokens stored as digests, session revoked on replay</li>
-<li><b>Measured analytics:</b> release stats cut from 53 SQL statements to 3 in a local 10,000-bug benchmark</li>
-<li><b>185 backend test cases</b>, including race-condition tests</li>
-</ul>
-</td>
-</tr>
-</table>
-
-### [BookMark Management System](https://github.com/zarishnasir123/bookmark-management-system): links with notes, tags and a JSON API
-
-A Django app where users save, organize and share links, with the same features available through a browser UI and a JWT-authenticated JSON API.
-
-[Live demo](https://zarish-nasir12.alwaysdata.net/) · [API reference](https://github.com/zarishnasir123/bookmark-management-system/blob/main/backend/API.md) · [Source](https://github.com/zarishnasir123/bookmark-management-system)
-
-![Python](https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=FFD43B)
-![Django](https://img.shields.io/badge/Django-1e293b?style=flat-square&logo=django&logoColor=white)
+![OpenAPI / Swagger](https://img.shields.io/badge/OpenAPI_%2F_Swagger-1e293b?style=flat-square&logo=swagger&logoColor=85EA2D)
 ![SQLite](https://img.shields.io/badge/SQLite-1e293b?style=flat-square&logo=sqlite&logoColor=7DB9E8)
-![JWT](https://img.shields.io/badge/JWT-1e293b?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis_%28rate_limits%29-1e293b?style=flat-square&logo=redis&logoColor=FF6B6B)
+![MySQL](https://img.shields.io/badge/MySQL-1e293b?style=flat-square&logo=mysql&logoColor=5D9FD6)
+![Redis (rate limiting)](https://img.shields.io/badge/Redis_%28rate_limiting%29-1e293b?style=flat-square&logo=redis&logoColor=FF6B6B)
+![Node.js](https://img.shields.io/badge/Node.js-1e293b?style=flat-square&logo=nodedotjs&logoColor=6CC24A)
+![Express](https://img.shields.io/badge/Express-1e293b?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-1e293b?style=flat-square&logo=mongodb&logoColor=47A248)
+![WebSockets](https://img.shields.io/badge/WebSockets-1e293b?style=flat-square&logo=socketdotio&logoColor=white)
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/zarishnasir123/bookmark-management-system"><img src="https://raw.githubusercontent.com/zarishnasir123/bookmark-management-system/main/screenshots/dashboard.png" alt="BookMark dashboard with totals, recent bookmarks and top categories" /></a>
-</td>
-<td width="50%" valign="top">
-<ul>
-<li><b>One service layer, two entry points:</b> the HTML views and the API share validation and ownership rules</li>
-<li><b>Data isolation:</b> every private query is scoped to its owner, and other users' items return <code>404</code></li>
-<li><b>Token safety:</b> single-use refresh tokens, a blacklist, and a token version that logs out every device after a password change</li>
-<li><b>Fixed query counts:</b> tests assert lists load in a constant number of queries, whatever their size</li>
-<li><b>280 test cases</b>, mapped to the project's requirements</li>
-</ul>
-</td>
-</tr>
-</table>
+**Testing and tools:** Django test runner · pytest · Playwright · GitHub Actions · cURL · pgAdmin<br/>
+**Deployment and platforms:** alwaysdata · PythonAnywhere · Gunicorn · WhiteNoise · Supabase
 
-### More projects
+## Featured projects
 
-| Project | What it shows | Stack |
-|---|---|---|
-| [QR Studio](https://github.com/zarishnasir123/Django-QR-Code-Generator) | QR generation and OpenCV decoding, a private per-browser history through a signed cookie without accounts | Django · OpenCV · Pillow |
-| [LawFlow](https://github.com/zarishnasir123/LawFlow) | Final-year project: court case platform with four roles, JWT with refresh cookies, WebSocket chat, payments and CI | Node.js · Express · PostgreSQL · React · TypeScript |
-| [Django Practice](https://github.com/zarishnasir123/Django-Practice) | 110 documented chapters, from custom auth and class-based views to ORM optimization ([18 → 2 queries](https://github.com/zarishnasir123/Django-Practice/tree/main/Ch100)) and Django Silk | Django |
-| [Jarvis](https://github.com/zarishnasir123/Python_Project1_JARVIS) | A Python voice assistant that calls external AI and data APIs | Python |
+### [BugNova](https://github.com/zarishnasir123/bugnova): bug triage and release readiness
 
----
+A Django and PostgreSQL backend for bug triage and independent QA. It blocks release approval until every selected bug has a successfully verified fix.
+
+[Live demo](https://zarish-nasir12.alwaysdata.net/bugnova/) · [Swagger API](https://zarish-nasir12.alwaysdata.net/bugnova/api/docs/) · [Architecture](https://github.com/zarishnasir123/bugnova#architecture) · [Test suite](https://github.com/zarishnasir123/bugnova#tests) · [Benchmark report](https://github.com/zarishnasir123/bugnova/blob/main/backend/docs/analytics-performance.md) · [Source](https://github.com/zarishnasir123/bugnova)<br/>
+`Python` `Django` `PostgreSQL` `JWT` `React + TypeScript`
+
+- **Controlled workflow:** five role-checked bug states, an audit event for every change, and QA by someone other than the developer who submitted the fix
+- **Concurrency-safe:** `select_for_update()` row locks inside transactions, and QA decisions about an outdated fix attempt are rejected with `409`
+- **Token security:** rotating refresh tokens stored as digests, where reusing an old token revokes the session
+- **Query optimization:** release analytics went from 53 SQL statements to 3 in a documented local benchmark (median request about 294 ms → 42 ms at 10,000 bugs)
+- **185 backend test cases**, including concurrent-request tests
+
+<img src="https://raw.githubusercontent.com/zarishnasir123/bugnova/main/docs/screenshots/project-overview.png" width="100%" alt="BugNova project overview with issue totals, open-issue trend and QA activity" />
+
+### [BookMark Management System](https://github.com/zarishnasir123/bookmark-management-system): links, notes and a JSON API
+
+A deployed Django app for saving, organizing and sharing links, with the same features in a browser UI and a JWT-authenticated JSON API.
+
+[Live demo](https://zarish-nasir12.alwaysdata.net/) · [API reference](https://github.com/zarishnasir123/bookmark-management-system/blob/main/backend/API.md) · [Architecture](https://github.com/zarishnasir123/bookmark-management-system/blob/main/backend/ARCHITECTURE.md) · [Test suite](https://github.com/zarishnasir123/bookmark-management-system/blob/main/backend/TESTS.md) · [Source](https://github.com/zarishnasir123/bookmark-management-system)<br/>
+`Python` `Django` `SQLite` `JWT`
+
+- **One service layer for two entry points:** the HTML views and the API share validation and ownership rules
+- **Data isolation:** private queries are scoped to their owner, so other users' items return `404`
+- **Token safety:** single-use refresh tokens, a blacklist, and a token version that signs out every device after a password change
+- **280 test cases** mapped to the requirements, including fixed query-count checks
+
+<img src="https://raw.githubusercontent.com/zarishnasir123/bookmark-management-system/main/screenshots/dashboard.png" width="100%" alt="BookMark dashboard with totals, recent bookmarks and top categories" />
 
 ## Backend engineering in practice
 
-| Capability | How I've implemented it |
+| Area | Applied in BugNova and BookMark |
 |---|---|
-| Token lifecycle | Short-lived access tokens, rotating refresh tokens, replay detection and per-session logout ([BugNova](https://github.com/zarishnasir123/bugnova/blob/main/backend/accounts/refresh_tokens.py)) |
-| Project-level authorization | Lead, Developer and QA roles per project, read from the database on every request |
-| Transactional workflows | Service functions that lock rows, re-check permissions and write audit events in one transaction |
-| Concurrency | Row-level locking, stale-request rejection, and tests that run competing requests |
-| Relational modeling | Check and unique constraints that keep invalid states out of the database |
-| Query performance | `select_related`, conditional aggregation, composite indexes and query-count tests |
-| API design and docs | Plain Django JSON APIs with one error format, request IDs, OpenAPI and Swagger UI |
-| Hardening | Rate limits, request size limits, secure production settings and redacted logs |
+| Auth and access | JWT, refresh rotation, token blacklisting, project-level RBAC |
+| Data and consistency | Relational modelling, database constraints, transactions, row locks |
+| API quality | Input validation, consistent JSON errors, OpenAPI docs |
+| Delivery | Automated test suites and live deployments |
 
----
+## More projects
 
-## Tech stack
+- **[LawFlow](https://github.com/zarishnasir123/LawFlow):** final-year project. A court case platform with four roles, JWT with refresh cookies, WebSocket chat and payments (Node.js, Express, PostgreSQL).
+- **[QR Studio](https://github.com/zarishnasir123/Django-QR-Code-Generator):** QR generation and OpenCV decoding, with a private per-browser history through a signed cookie (Django, OpenCV).
+- **[Django Practice](https://github.com/zarishnasir123/Django-Practice):** 110 documented Django topics, from custom auth to ORM optimization ([18 → 2 queries](https://github.com/zarishnasir123/Django-Practice/tree/main/Ch100)) and request profiling.
 
-**Languages**<br/>
-![Python](https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=FFD43B)
-![SQL](https://img.shields.io/badge/SQL-1e293b?style=flat-square&logo=postgresql&logoColor=6DA6E8)
-![JavaScript](https://img.shields.io/badge/JavaScript-1e293b?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-1e293b?style=flat-square&logo=typescript&logoColor=6FA8DC)
+## Additional technologies
 
-**Backend**<br/>
-![Django](https://img.shields.io/badge/Django-1e293b?style=flat-square&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-1e293b?style=flat-square&logo=nodedotjs&logoColor=6CC24A)
-![Express](https://img.shields.io/badge/Express-1e293b?style=flat-square&logo=express&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-1e293b?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![OpenAPI](https://img.shields.io/badge/OpenAPI_/_Swagger-1e293b?style=flat-square&logo=swagger&logoColor=85EA2D)
-![WebSockets](https://img.shields.io/badge/WebSockets-1e293b?style=flat-square&logo=socketdotio&logoColor=white)
+JavaScript · TypeScript · React · React Native (Expo) · Tailwind CSS · HTML · CSS
 
-**Databases**<br/>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e293b?style=flat-square&logo=postgresql&logoColor=6DA6E8)
-![SQLite](https://img.shields.io/badge/SQLite-1e293b?style=flat-square&logo=sqlite&logoColor=7DB9E8)
-![MySQL](https://img.shields.io/badge/MySQL-1e293b?style=flat-square&logo=mysql&logoColor=5D9FD6)
-![MongoDB](https://img.shields.io/badge/MongoDB-1e293b?style=flat-square&logo=mongodb&logoColor=47A248)
-![Supabase](https://img.shields.io/badge/Supabase-1e293b?style=flat-square&logo=supabase&logoColor=3ECF8E)
+Used in [BugNova](https://github.com/zarishnasir123/bugnova)'s dashboard, [LawFlow](https://github.com/zarishnasir123/LawFlow), [BurgerBliss](https://github.com/zarishnasir123/BurgerBliss-), [BurgaBliss Mobile](https://github.com/zarishnasir123/BurgaBliss-Mobile-App) and [Pokémon Explorer](https://github.com/zarishnasir123/pokemon-explorer).
 
-**Testing**<br/>
-![Django tests](https://img.shields.io/badge/Django_test_runner-1e293b?style=flat-square&logo=django&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-1e293b?style=flat-square&logo=pytest&logoColor=0A9EDC)
-![Playwright](https://img.shields.io/badge/Playwright-1e293b?style=flat-square&logo=playwright&logoColor=2EAD33)
-![Vitest](https://img.shields.io/badge/Vitest-1e293b?style=flat-square&logo=vitest&logoColor=FCC72B)
+## Currently exploring
 
-**Frontend (complementary)**<br/>
-![React](https://img.shields.io/badge/React-1e293b?style=flat-square&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native_%28Expo%29-1e293b?style=flat-square&logo=expo&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1e293b?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
-![HTML5](https://img.shields.io/badge/HTML5-1e293b?style=flat-square&logo=html5&logoColor=F16529)
-![CSS3](https://img.shields.io/badge/CSS3-1e293b?style=flat-square&logo=css&logoColor=6FA8DC)
-
-**Tools and deployment**<br/>
-![Git](https://img.shields.io/badge/Git-1e293b?style=flat-square&logo=git&logoColor=F05032)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1e293b?style=flat-square&logo=githubactions&logoColor=5FA9F2)
-![Postman](https://img.shields.io/badge/Postman-1e293b?style=flat-square&logo=postman&logoColor=FF6C37)
-![pgAdmin](https://img.shields.io/badge/pgAdmin-1e293b?style=flat-square&logo=postgresql&logoColor=6DA6E8)
-![VS Code](https://img.shields.io/badge/VS_Code-1e293b?style=flat-square&logo=visualstudiocode&logoColor=3FA9F5)
-![alwaysdata](https://img.shields.io/badge/alwaysdata-1e293b?style=flat-square)
-![PythonAnywhere](https://img.shields.io/badge/PythonAnywhere-1e293b?style=flat-square&logo=pythonanywhere&logoColor=a5b4fc)
-![Gunicorn](https://img.shields.io/badge/Gunicorn-1e293b?style=flat-square&logo=gunicorn&logoColor=3DBA8A)
-
----
-
-## Frontend and full-stack background
-
-Before focusing on the backend, I built frontend and full-stack apps. That experience helps me design APIs that are easy to consume, think through client-server flows end to end, and ship complete applications.
-
-| Project | Stack |
-|---|---|
-| [LawFlow](https://github.com/zarishnasir123/LawFlow): React dashboards for clients, lawyers and admins | React 19 · TypeScript · TanStack Query |
-| [BurgerBliss](https://github.com/zarishnasir123/BurgerBliss-): restaurant ordering web app | React · Express · MongoDB |
-| [BurgaBliss Mobile](https://github.com/zarishnasir123/BurgaBliss-Mobile-App): mobile ordering app | React Native · Expo · Firebase |
-| [Pokémon Explorer](https://github.com/zarishnasir123/pokemon-explorer): browse stats from a public API | React |
-
----
-
-## Learning next
-
-These are on my roadmap. I haven't used them in a project yet.
-
-`Django REST Framework` · `Docker` · `CI/CD pipelines` · `Cloud deployment` · `Redis caching` · `Celery` · `RabbitMQ` · `Elasticsearch` · `Kafka` · `Event-driven architecture` · `System design` · `Observability`
-
----
-
-## GitHub activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/stats-dark.svg" />
-  <img src="profile/stats-light.svg" alt="GitHub activity: total commits, pull requests and merged pull requests" />
-</picture>
-
----
-
-<p align="center">
-  <a href="https://github.com/zarishnasir123">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/zarish-nasir-43160a430">LinkedIn</a> ·
-  <a href="mailto:zarishnasir12345@gmail.com">zarishnasir12345@gmail.com</a>
-</p>
+`Django REST Framework` · `Docker` · `Redis caching and Celery` · `System design`

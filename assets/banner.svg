@@ -30,36 +30,36 @@
     <text x="64" y="138" font-size="50" font-weight="700" fill="#f8fafc">Zarish Nasir</text>
     <text x="64" y="182" font-size="26" font-weight="600" fill="#a5b4fc">Backend Developer</text>
     <text x="64" y="218" font-size="18" fill="#cbd5e1">Python  ·  Django  ·  PostgreSQL  ·  API Development</text>
-    <text x="64" y="262" font-size="16" fill="#94a3b8">Building secure APIs, transactional workflows and</text>
-    <text x="64" y="284" font-size="16" fill="#94a3b8">data-driven backends.</text>
+    <text x="64" y="262" font-size="16" fill="#b6c2d6">Building secure APIs, transactional workflows and</text>
+    <text x="64" y="284" font-size="16" fill="#b6c2d6">data-driven backends.</text>
   </g>
 
   <!-- Right: request path motif -->
-  <g font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="13">
+  <g font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="14">
     <g>
       <rect x="760" y="70" width="150" height="56" rx="10" fill="#111827" stroke="#4f46e5"/>
       <text x="835" y="95" text-anchor="middle" fill="#e0e7ff" font-size="15" font-weight="700">API</text>
-      <text x="835" y="114" text-anchor="middle" fill="#94a3b8">JWT · RBAC</text>
+      <text x="835" y="114" text-anchor="middle" fill="#cbd5e1">JWT · RBAC</text>
     </g>
     <g>
-      <rect x="1050" y="70" width="170" height="56" rx="10" fill="#111827" stroke="#4f46e5"/>
+      <rect x="1040" y="70" width="190" height="56" rx="10" fill="#111827" stroke="#4f46e5"/>
       <text x="1135" y="95" text-anchor="middle" fill="#e0e7ff" font-size="15" font-weight="700">Services</text>
-      <text x="1135" y="114" text-anchor="middle" fill="#94a3b8">atomic · row locks</text>
+      <text x="1135" y="114" text-anchor="middle" fill="#cbd5e1">atomic · row locks</text>
     </g>
     <g>
-      <rect x="1050" y="196" width="170" height="56" rx="10" fill="#111827" stroke="#4f46e5"/>
+      <rect x="1040" y="196" width="190" height="56" rx="10" fill="#111827" stroke="#4f46e5"/>
       <text x="1135" y="221" text-anchor="middle" fill="#e0e7ff" font-size="15" font-weight="700">PostgreSQL</text>
-      <text x="1135" y="240" text-anchor="middle" fill="#94a3b8">constraints · indexes</text>
+      <text x="1135" y="240" text-anchor="middle" fill="#cbd5e1">constraints · indexes</text>
     </g>
     <g>
-      <rect x="760" y="196" width="150" height="56" rx="10" fill="#111827" stroke="#334155" stroke-dasharray="4 4"/>
+      <rect x="760" y="196" width="150" height="56" rx="10" fill="#111827" stroke="#6366f1" stroke-dasharray="4 4"/>
       <text x="835" y="221" text-anchor="middle" fill="#e0e7ff" font-size="15" font-weight="700">Analytics</text>
-      <text x="835" y="240" text-anchor="middle" fill="#94a3b8">aggregation</text>
+      <text x="835" y="240" text-anchor="middle" fill="#cbd5e1">aggregation</text>
     </g>
-    <path d="M910 98 H1046" stroke="#818cf8" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+    <path d="M910 98 H1036" stroke="#818cf8" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
     <path d="M1135 126 V192" stroke="#818cf8" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
-    <path d="M1050 224 H914" stroke="#64748b" stroke-width="2" stroke-dasharray="5 5" fill="none" marker-end="url(#arrow)"/>
-    <text x="978" y="88" text-anchor="middle" fill="#64748b" font-size="12">request</text>
-    <text x="1148" y="164" fill="#64748b" font-size="12">transaction</text>
+    <path d="M1040 224 H914" stroke="#818cf8" stroke-opacity="0.75" stroke-width="2" stroke-dasharray="5 5" fill="none" marker-end="url(#arrow)"/>
+    <text x="978" y="88" text-anchor="middle" fill="#a5b4fc" font-size="13">request</text>
+    <text x="1148" y="164" fill="#a5b4fc" font-size="13">transaction</text>
   </g>
 </svg>
