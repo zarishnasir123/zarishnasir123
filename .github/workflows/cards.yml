@@ -3,7 +3,7 @@ name: Update profile cards
 on:
   push:
     branches: [main]
-    paths: [".github/workflows/cards.yml", "README.md"]
+    paths: [".github/workflows/cards.yml"]
   schedule:
     - cron: "17 3 * * *" # daily
   workflow_dispatch:
@@ -14,57 +14,26 @@ jobs:
     permissions:
       contents: write
     env:
-      # Dark theme matching the profile: near-black cards, green accents
-      THEME: bg_color=0d1117&title_color=3fb950&text_color=c9d1d9&icon_color=3fb950&border_color=30363d&ring_color=3fb950&disable_animations=true
+      COMMON: username=zarishnasir123&show_icons=true&include_all_commits=true&hide=stars,issues,contribs&show=prs_merged&custom_title=GitHub Activity&hide_rank=true&disable_animations=true&card_width=420
+      DARK: bg_color=0f172a&title_color=a5b4fc&text_color=cbd5e1&icon_color=818cf8&border_color=1e293b
+      LIGHT: bg_color=ffffff&title_color=4338ca&text_color=334155&icon_color=4f46e5&border_color=e2e8f0
     steps:
       - uses: actions/checkout@v6
 
-      - name: Stats card
+      - name: Activity card (dark)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=zarishnasir123&show_icons=true&include_all_commits=true&hide=stars,issues,contribs&show=prs_merged&custom_title=GitHub Activity&${{ env.THEME }}
-          path: profile/stats.svg
+          options: ${{ env.COMMON }}&${{ env.DARK }}
+          path: profile/stats-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Languages card
+      - name: Activity card (light)
         uses: stats-organization/github-readme-stats-action@v2
         with:
-          card: top-langs
-          options: username=zarishnasir123&layout=donut&langs_count=6&hide=HTML,CSS,PowerShell,PLpgSQL&size_weight=0.5&count_weight=0.5&custom_title=Languages&${{ env.THEME }}
-          path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Pin BugNova
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=zarishnasir123&repo=bugnova&${{ env.THEME }}
-          path: profile/pin-bugnova.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Pin BookMark
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=zarishnasir123&repo=bookmark-management-system&${{ env.THEME }}
-          path: profile/pin-bookmark.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Pin QR Studio
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=zarishnasir123&repo=Django-QR-Code-Generator&${{ env.THEME }}
-          path: profile/pin-qr.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Pin LawFlow
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=zarishnasir123&repo=LawFlow&${{ env.THEME }}
-          path: profile/pin-lawflow.svg
+          card: stats
+          options: ${{ env.COMMON }}&${{ env.LIGHT }}
+          path: profile/stats-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit cards
