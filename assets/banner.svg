@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
+  <title id="t">Zarish Nasir, Backend Developer</title>
+  <desc id="d">Python, Django, PostgreSQL, Apache Kafka and API development. Building secure APIs, transactional workflows and data-driven backends.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1120"/>
+      <stop offset="0.6" stop-color="#111a33"/>
+      <stop offset="1" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.35" r="0.5">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.55"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#818cf8"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="18" fill="url(#dots)"/>
+  <rect width="1280" height="320" rx="18" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="18" fill="none" stroke="#312e81" stroke-opacity="0.8"/>
+
+  <!-- Left: identity -->
+  <g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+    <text x="64" y="84" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="16" fill="#818cf8" letter-spacing="1">~/zarish-nasir</text>
+    <text x="64" y="138" font-size="50" font-weight="700" fill="#f8fafc">Zarish Nasir</text>
+    <text x="64" y="182" font-size="26" font-weight="600" fill="#a5b4fc">Backend Developer</text>
+    <text x="64" y="218" font-size="18" fill="#cbd5e1">Python  ·  Django  ·  PostgreSQL  ·  Apache Kafka  ·  API Development</text>
+    <text x="64" y="262" font-size="16" fill="#b6c2d6">Building secure APIs, transactional workflows and</text>
+    <text x="64" y="284" font-size="16" fill="#b6c2d6">data-driven backends.</text>
+  </g>
+
+  <!-- Right: request path motif -->
+  <g font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="14">
+    <g>
+      <rect x="660" y="70" width="140" height="56" rx="10" fill="#111827" stroke="#4f46e5"/>
+      <text x="730" y="95" text-anchor="middle" fill="#e0e7ff" font-size="15" font-weight="700">API</text>
+      <text x="730" y="114" text-anchor="middle" fill="#cbd5e1">JWT · RBAC</text>
+    </g>
+    <g>
+      <rect x="1040" y="70" width="190" height="56" rx="10" fill="#111827" stroke="#4f46e5"/>
+      <text x="1135" y="95" text-anchor="middle" fill="#e0e7ff" font-size="15" font-weight="700">Services</text>
+      <text x="1135" y="114" text-anchor="middle" fill="#cbd5e1">atomic · row locks</text>
+    </g>
+    <g>
+      <rect x="1040" y="196" width="190" height="56" rx="10" fill="#111827" stroke="#4f46e5"/>
+      <text x="1135" y="221" text-anchor="middle" fill="#e0e7ff" font-size="15" font-weight="700">PostgreSQL</text>
+      <text x="1135" y="240" text-anchor="middle" fill="#cbd5e1">constraints · indexes</text>
+    </g>
+    <g>
+      <rect x="660" y="196" width="140" height="56" rx="10" fill="#111827" stroke="#6366f1" stroke-dasharray="4 4"/>
+      <text x="730" y="221" text-anchor="middle" fill="#e0e7ff" font-size="15" font-weight="700">Analytics</text>
+      <text x="730" y="240" text-anchor="middle" fill="#cbd5e1">aggregation</text>
+    </g>
+    <g>
+      <rect x="850" y="196" width="140" height="56" rx="10" fill="#111827" stroke="#4f46e5"/>
+      <text x="920" y="221" text-anchor="middle" fill="#e0e7ff" font-size="15" font-weight="700">Kafka</text>
+      <text x="920" y="240" text-anchor="middle" fill="#cbd5e1">outbox · events</text>
+    </g>
+    <path d="M800 98 H1036" stroke="#818cf8" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+    <path d="M1135 126 V192" stroke="#818cf8" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+    <path d="M1040 224 H994" stroke="#818cf8" stroke-opacity="0.75" stroke-width="2" stroke-dasharray="5 5" fill="none" marker-end="url(#arrow)"/>
+    <path d="M850 224 H804" stroke="#818cf8" stroke-opacity="0.75" stroke-width="2" stroke-dasharray="5 5" fill="none" marker-end="url(#arrow)"/>
+    <text x="920" y="88" text-anchor="middle" fill="#a5b4fc" font-size="13">request</text>
+    <text x="1148" y="164" fill="#a5b4fc" font-size="13">transaction</text>
+  </g>
+</svg>
