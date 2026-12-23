@@ -1,10 +1,13 @@
-<img src="assets/banner.svg" width="100%" alt="Zarish Nasir, Backend Developer: Python, Django, PostgreSQL and API development" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+  <img src="assets/banner-light.svg" width="100%" alt="Zarish Nasir, Backend Developer: Python, Django, PostgreSQL and API development" />
+</picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/zarish-nasir-43160a430"><img src="https://img.shields.io/badge/LinkedIn-1e293b?style=flat-square&logo=linkedin&logoColor=a5b4fc" alt="LinkedIn" /></a>
-  <a href="mailto:zarishnasir12345@gmail.com"><img src="https://img.shields.io/badge/zarishnasir12345@gmail.com-1e293b?style=flat-square&logo=gmail&logoColor=a5b4fc" alt="Email" /></a>
-  <a href="https://zarish-nasir12.alwaysdata.net/bugnova/"><img src="https://img.shields.io/badge/BugNova_live-1e293b?style=flat-square&logo=django&logoColor=a5b4fc" alt="BugNova live app" /></a>
-  <a href="https://zarish-nasir12.alwaysdata.net/"><img src="https://img.shields.io/badge/BookMark_live-1e293b?style=flat-square&logo=django&logoColor=a5b4fc" alt="BookMark live app" /></a>
+  <a href="https://www.linkedin.com/in/zarish-nasir-43160a430">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:zarishnasir12345@gmail.com">zarishnasir12345@gmail.com</a> &nbsp;·&nbsp;
+  <a href="https://zarish-nasir12.alwaysdata.net/bugnova/">BugNova live</a> &nbsp;·&nbsp;
+  <a href="https://zarish-nasir12.alwaysdata.net/">BookMark live</a>
 </p>
 
 ## About
@@ -17,35 +20,27 @@ I recently learned Apache Kafka by building [TrackPulse](https://github.com/zari
 
 **Open to Backend Engineer, Backend Developer, Python/Django Developer and Associate Software Engineer roles.**
 
-## Core stack
-
-![Python](https://img.shields.io/badge/Python-1e293b?style=for-the-badge&logo=python&logoColor=FFD43B)
-![Django](https://img.shields.io/badge/Django-1e293b?style=for-the-badge&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e293b?style=for-the-badge&logo=postgresql&logoColor=6DA6E8)
-![SQL](https://img.shields.io/badge/SQL-1e293b?style=for-the-badge&logo=postgresql&logoColor=a5b4fc)
-![REST APIs](https://img.shields.io/badge/REST_APIs-1e293b?style=for-the-badge&logo=openapiinitiative&logoColor=86E35B)
-![Git](https://img.shields.io/badge/Git-1e293b?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-1e293b?style=for-the-badge&logo=github&logoColor=white)
-
-**Recently learned, used in TrackPulse**<br/>
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-1e293b?style=flat-square&logo=apachekafka&logoColor=white)
-![Django Channels](https://img.shields.io/badge/Django_Channels-1e293b?style=flat-square&logo=django&logoColor=white)
-
-**Also used**<br/>
-![JWT](https://img.shields.io/badge/JWT-1e293b?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![OpenAPI / Swagger](https://img.shields.io/badge/OpenAPI_%2F_Swagger-1e293b?style=flat-square&logo=swagger&logoColor=85EA2D)
-![SQLite](https://img.shields.io/badge/SQLite-1e293b?style=flat-square&logo=sqlite&logoColor=7DB9E8)
-![MySQL](https://img.shields.io/badge/MySQL-1e293b?style=flat-square&logo=mysql&logoColor=5D9FD6)
-![Redis](https://img.shields.io/badge/Redis-1e293b?style=flat-square&logo=redis&logoColor=FF6B6B)
-![Node.js](https://img.shields.io/badge/Node.js-1e293b?style=flat-square&logo=nodedotjs&logoColor=6CC24A)
-![Express](https://img.shields.io/badge/Express-1e293b?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-1e293b?style=flat-square&logo=mongodb&logoColor=47A248)
-![WebSockets](https://img.shields.io/badge/WebSockets-1e293b?style=flat-square&logo=socketdotio&logoColor=white)
-
-**Testing and tools:** Django test runner · pytest · Playwright · GitHub Actions · cURL · pgAdmin<br/>
-**Deployment and platforms:** alwaysdata · PythonAnywhere · Gunicorn · WhiteNoise · Supabase
-
 ## Featured projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/zarishnasir123/TrackPulse"><img src="assets/trackpulse.jpg" width="100%" alt="TrackPulse live tracking map" /></a><br/>
+      <b><a href="https://github.com/zarishnasir123/TrackPulse">TrackPulse</a></b><br/>
+      <sub>Real-time delivery and fleet tracking with Kafka</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/zarishnasir123/bugnova"><img src="assets/bugnova.jpg" width="100%" alt="BugNova project overview" /></a><br/>
+      <b><a href="https://github.com/zarishnasir123/bugnova">BugNova</a></b><br/>
+      <sub>Bug triage and release readiness</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/zarishnasir123/bookmark-management-system"><img src="assets/bookmark.jpg" width="100%" alt="BookMark dashboard" /></a><br/>
+      <b><a href="https://github.com/zarishnasir123/bookmark-management-system">BookMark</a></b><br/>
+      <sub>Links, notes and a JSON API</sub>
+    </td>
+  </tr>
+</table>
 
 ### [TrackPulse](https://github.com/zarishnasir123/TrackPulse): real-time delivery and fleet tracking
 
@@ -61,7 +56,13 @@ My newest project, started in December 2026. A customer places an order, the sys
 - **Safe rider assignment:** row locks and partial unique constraints stop a rider from being reserved for two orders at once
 - **481 backend test cases**, including race tests with real threads
 
+<details>
+<summary>View screenshot</summary>
+<br/>
+
 <img src="https://raw.githubusercontent.com/zarishnasir123/TrackPulse/main/docs/screenshots/01-hero-live-tracking.jpg" width="100%" alt="TrackPulse live tracking page with the rider's route on a map and the delivery steps" />
+
+</details>
 
 ### [BugNova](https://github.com/zarishnasir123/bugnova): bug triage and release readiness
 
@@ -76,7 +77,13 @@ A Django and PostgreSQL backend for bug triage and independent QA. It blocks rel
 - **Query optimization:** release analytics went from 53 SQL statements to 3 in a documented local benchmark (median request about 294 ms → 42 ms at 10,000 bugs)
 - **185 backend test cases**, including concurrent-request tests
 
+<details>
+<summary>View screenshot</summary>
+<br/>
+
 <img src="https://raw.githubusercontent.com/zarishnasir123/bugnova/main/docs/screenshots/project-overview.png" width="100%" alt="BugNova project overview with issue totals, open-issue trend and QA activity" />
+
+</details>
 
 ### [BookMark Management System](https://github.com/zarishnasir123/bookmark-management-system): links, notes and a JSON API
 
@@ -90,7 +97,26 @@ A deployed Django app for saving, organizing and sharing links, with the same fe
 - **Token safety:** single-use refresh tokens, a blacklist, and a token version that signs out every device after a password change
 - **280 test cases** mapped to the requirements, including fixed query-count checks
 
+<details>
+<summary>View screenshot</summary>
+<br/>
+
 <img src="https://raw.githubusercontent.com/zarishnasir123/bookmark-management-system/main/screenshots/dashboard.png" width="100%" alt="BookMark dashboard with totals, recent bookmarks and top categories" />
+
+</details>
+
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| **Core** | Python, Django, PostgreSQL, SQL, REST APIs, Git, GitHub |
+| **Recently learned** | Apache Kafka, Django Channels (both used in TrackPulse) |
+| **Also used** | JWT, OpenAPI / Swagger, SQLite, MySQL, Redis, Node.js, Express, MongoDB, WebSockets |
+| **Testing and tools** | Django test runner, pytest, Playwright, GitHub Actions, cURL, pgAdmin |
+| **Deployment and platforms** | alwaysdata, PythonAnywhere, Gunicorn, WhiteNoise, Supabase |
+| **Frontend** | JavaScript, TypeScript, React, React Native (Expo), Tailwind CSS, HTML, CSS |
+
+Frontend work is in the [TrackPulse](https://github.com/zarishnasir123/TrackPulse) and [BugNova](https://github.com/zarishnasir123/bugnova) frontends, [LawFlow](https://github.com/zarishnasir123/LawFlow), [BurgerBliss](https://github.com/zarishnasir123/BurgerBliss-), [BurgaBliss Mobile](https://github.com/zarishnasir123/BurgaBliss-Mobile-App) and [Pokémon Explorer](https://github.com/zarishnasir123/pokemon-explorer).
 
 ## Backend engineering in practice
 
@@ -110,12 +136,6 @@ A deployed Django app for saving, organizing and sharing links, with the same fe
 - **[LawFlow](https://github.com/zarishnasir123/LawFlow):** final-year project. A court case platform with four roles, JWT with refresh cookies, WebSocket chat and payments (Node.js, Express, PostgreSQL).
 - **[QR Studio](https://github.com/zarishnasir123/Django-QR-Code-Generator):** QR generation and OpenCV decoding, with a private per-browser history through a signed cookie (Django, OpenCV).
 - **[Django Practice](https://github.com/zarishnasir123/Django-Practice):** 110 documented Django topics, from custom auth to ORM optimization ([18 → 2 queries](https://github.com/zarishnasir123/Django-Practice/tree/main/Ch100)) and request profiling.
-
-## Additional technologies
-
-JavaScript · TypeScript · React · React Native (Expo) · Tailwind CSS · HTML · CSS
-
-Used in the [TrackPulse](https://github.com/zarishnasir123/TrackPulse) and [BugNova](https://github.com/zarishnasir123/bugnova) frontends, [LawFlow](https://github.com/zarishnasir123/LawFlow), [BurgerBliss](https://github.com/zarishnasir123/BurgerBliss-), [BurgaBliss Mobile](https://github.com/zarishnasir123/BurgaBliss-Mobile-App) and [Pokémon Explorer](https://github.com/zarishnasir123/pokemon-explorer).
 
 ## Currently exploring
 
