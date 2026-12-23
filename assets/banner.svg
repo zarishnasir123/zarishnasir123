@@ -1,6 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
   <title id="t">Zarish Nasir, Backend Developer</title>
   <desc id="d">Python, Django, PostgreSQL, Apache Kafka and API development. Building secure APIs, transactional workflows and data-driven backends.</desc>
+  <style>
+    /* One 10 s loop: five stages of 2 s, one per box */
+    .box { animation: lit 10s infinite }
+    .cap { opacity: 0; animation: show 10s infinite }
+    .s1 { animation-delay: 0s } .s2 { animation-delay: -8s } .s3 { animation-delay: -6s } .s4 { animation-delay: -4s } .s5 { animation-delay: -2s }
+    .dot { animation: travel 10s infinite ease-in-out }
+    .flow { animation: flow 1s linear infinite }
+    @keyframes lit { 0%, 17% { stroke: #c7d2fe; stroke-width: 3px; fill: #312e81 } 21%, 97% { stroke: #4f46e5; stroke-width: 1px; fill: #111827 } 100% { stroke: #c7d2fe; stroke-width: 3px; fill: #312e81 } }
+    @keyframes show { 0%, 17% { opacity: 1 } 19%, 98% { opacity: 0 } 100% { opacity: 1 } }
+    @keyframes travel {
+      0%, 11% { transform: translate(730px, 98px); opacity: 1 }
+      20%, 31% { transform: translate(1135px, 98px) }
+      40%, 51% { transform: translate(1135px, 224px) }
+      60%, 71% { transform: translate(920px, 224px) }
+      80%, 98% { transform: translate(730px, 224px); opacity: 1 }
+      99% { transform: translate(730px, 224px); opacity: 0 }
+      100% { transform: translate(730px, 98px); opacity: 0 }
+    }
+    @keyframes flow { to { stroke-dashoffset: -10 } }
+    @media (prefers-reduced-motion: reduce) { .box, .flow, .cap, .dot { animation: none } .dot { opacity: 0 } .s1.cap { opacity: 0 } }
+  </style>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1120"/>
@@ -36,36 +57,42 @@
 
   <!-- Right: request path motif -->
   <g font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="14">
+    <path d="M800 98 H1036" stroke="#818cf8" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+    <path d="M1135 126 V192" stroke="#818cf8" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+    <path class="flow" d="M1040 224 H994" stroke="#818cf8" stroke-opacity="0.75" stroke-width="2" stroke-dasharray="5 5" fill="none" marker-end="url(#arrow)"/>
+    <path class="flow" d="M850 224 H804" stroke="#818cf8" stroke-opacity="0.75" stroke-width="2" stroke-dasharray="5 5" fill="none" marker-end="url(#arrow)"/>
+    <circle class="dot" r="8" fill="#e0e7ff" stroke="#818cf8" stroke-width="4"/>
     <g>
-      <rect x="660" y="70" width="140" height="56" rx="10" fill="#111827" stroke="#4f46e5"/>
+      <rect class="box s1" x="660" y="70" width="140" height="56" rx="10" fill="#111827" stroke="#4f46e5"/>
       <text x="730" y="95" text-anchor="middle" fill="#e0e7ff" font-size="15" font-weight="700">API</text>
       <text x="730" y="114" text-anchor="middle" fill="#cbd5e1">JWT · RBAC</text>
     </g>
     <g>
-      <rect x="1040" y="70" width="190" height="56" rx="10" fill="#111827" stroke="#4f46e5"/>
+      <rect class="box s2" x="1040" y="70" width="190" height="56" rx="10" fill="#111827" stroke="#4f46e5"/>
       <text x="1135" y="95" text-anchor="middle" fill="#e0e7ff" font-size="15" font-weight="700">Services</text>
       <text x="1135" y="114" text-anchor="middle" fill="#cbd5e1">atomic · row locks</text>
     </g>
     <g>
-      <rect x="1040" y="196" width="190" height="56" rx="10" fill="#111827" stroke="#4f46e5"/>
+      <rect class="box s3" x="1040" y="196" width="190" height="56" rx="10" fill="#111827" stroke="#4f46e5"/>
       <text x="1135" y="221" text-anchor="middle" fill="#e0e7ff" font-size="15" font-weight="700">PostgreSQL</text>
       <text x="1135" y="240" text-anchor="middle" fill="#cbd5e1">constraints · indexes</text>
     </g>
     <g>
-      <rect x="660" y="196" width="140" height="56" rx="10" fill="#111827" stroke="#6366f1" stroke-dasharray="4 4"/>
+      <rect class="box s5" x="660" y="196" width="140" height="56" rx="10" fill="#111827" stroke="#6366f1" stroke-dasharray="4 4"/>
       <text x="730" y="221" text-anchor="middle" fill="#e0e7ff" font-size="15" font-weight="700">Analytics</text>
       <text x="730" y="240" text-anchor="middle" fill="#cbd5e1">aggregation</text>
     </g>
     <g>
-      <rect x="850" y="196" width="140" height="56" rx="10" fill="#111827" stroke="#4f46e5"/>
+      <rect class="box s4" x="850" y="196" width="140" height="56" rx="10" fill="#111827" stroke="#4f46e5"/>
       <text x="920" y="221" text-anchor="middle" fill="#e0e7ff" font-size="15" font-weight="700">Kafka</text>
       <text x="920" y="240" text-anchor="middle" fill="#cbd5e1">outbox · events</text>
     </g>
-    <path d="M800 98 H1036" stroke="#818cf8" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
-    <path d="M1135 126 V192" stroke="#818cf8" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
-    <path d="M1040 224 H994" stroke="#818cf8" stroke-opacity="0.75" stroke-width="2" stroke-dasharray="5 5" fill="none" marker-end="url(#arrow)"/>
-    <path d="M850 224 H804" stroke="#818cf8" stroke-opacity="0.75" stroke-width="2" stroke-dasharray="5 5" fill="none" marker-end="url(#arrow)"/>
-    <text x="920" y="88" text-anchor="middle" fill="#a5b4fc" font-size="13">request</text>
+    <text x="920" y="80" text-anchor="middle" fill="#a5b4fc" font-size="13">request</text>
     <text x="1148" y="164" fill="#a5b4fc" font-size="13">transaction</text>
+    <text class="cap s1" x="945" y="291" text-anchor="middle" fill="#c7d2fe" font-size="18">1. API checks the access token</text>
+    <text class="cap s2" x="945" y="291" text-anchor="middle" fill="#c7d2fe" font-size="18">2. Service opens a transaction</text>
+    <text class="cap s3" x="945" y="291" text-anchor="middle" fill="#c7d2fe" font-size="18">3. Data and event are saved together</text>
+    <text class="cap s4" x="945" y="291" text-anchor="middle" fill="#c7d2fe" font-size="18">4. Kafka delivers the event</text>
+    <text class="cap s5" x="945" y="291" text-anchor="middle" fill="#c7d2fe" font-size="18">5. Analytics updates the daily numbers</text>
   </g>
 </svg>

@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Zarish Nasir, Backend Developer: Python, Django, PostgreSQL, Apache Kafka and API development" />
+<a href="https://github.com/zarishnasir123/TrackPulse/blob/main/docs/high-level-design.md"><img src="assets/banner.svg" width="100%" alt="Zarish Nasir, Backend Developer: Python, Django, PostgreSQL, Apache Kafka and API development" /></a>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/zarish-nasir-43160a430"><img src="https://img.shields.io/badge/LinkedIn-1e293b?style=flat-square&logo=linkedin&logoColor=a5b4fc" alt="LinkedIn" /></a>
