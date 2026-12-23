@@ -11,11 +11,11 @@
 
 I'm Zarish Nasir, a Software Engineering graduate (GIFT University, 2026) and Backend Developer focused on Python, Django and PostgreSQL.
 
-I build secure APIs, design relational databases, and implement reliable business workflows with a strong focus on authentication, data integrity, concurrency and database performance.
+I build secure APIs, relational data models and reliable business workflows, with a focus on authentication, data integrity, concurrency and query performance.
 
-I'm particularly interested in backend architecture, system design and scalable software systems. I learn by building, testing and deploying complete applications.
+I recently learned Apache Kafka by building [TrackPulse](https://github.com/zarishnasir123/TrackPulse), a delivery tracking platform that runs on a local three-broker cluster. It is my first event-driven project.
 
-**Open to Backend Developer, Python Developer, Django Developer and Associate Software Engineer opportunities.**
+**Open to Backend Engineer, Backend Developer, Python/Django Developer and Associate Software Engineer roles.**
 
 ## Core stack
 
@@ -27,12 +27,16 @@ I'm particularly interested in backend architecture, system design and scalable 
 ![Git](https://img.shields.io/badge/Git-1e293b?style=for-the-badge&logo=git&logoColor=F05032)
 ![GitHub](https://img.shields.io/badge/GitHub-1e293b?style=for-the-badge&logo=github&logoColor=white)
 
+**Recently learned, used in TrackPulse**<br/>
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-1e293b?style=flat-square&logo=apachekafka&logoColor=white)
+![Django Channels](https://img.shields.io/badge/Django_Channels-1e293b?style=flat-square&logo=django&logoColor=white)
+
 **Also used**<br/>
 ![JWT](https://img.shields.io/badge/JWT-1e293b?style=flat-square&logo=jsonwebtokens&logoColor=white)
 ![OpenAPI / Swagger](https://img.shields.io/badge/OpenAPI_%2F_Swagger-1e293b?style=flat-square&logo=swagger&logoColor=85EA2D)
 ![SQLite](https://img.shields.io/badge/SQLite-1e293b?style=flat-square&logo=sqlite&logoColor=7DB9E8)
 ![MySQL](https://img.shields.io/badge/MySQL-1e293b?style=flat-square&logo=mysql&logoColor=5D9FD6)
-![Redis (rate limiting)](https://img.shields.io/badge/Redis_%28rate_limiting%29-1e293b?style=flat-square&logo=redis&logoColor=FF6B6B)
+![Redis](https://img.shields.io/badge/Redis-1e293b?style=flat-square&logo=redis&logoColor=FF6B6B)
 ![Node.js](https://img.shields.io/badge/Node.js-1e293b?style=flat-square&logo=nodedotjs&logoColor=6CC24A)
 ![Express](https://img.shields.io/badge/Express-1e293b?style=flat-square&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-1e293b?style=flat-square&logo=mongodb&logoColor=47A248)
@@ -42,6 +46,22 @@ I'm particularly interested in backend architecture, system design and scalable 
 **Deployment and platforms:** alwaysdata · PythonAnywhere · Gunicorn · WhiteNoise · Supabase
 
 ## Featured projects
+
+### [TrackPulse](https://github.com/zarishnasir123/TrackPulse): real-time delivery and fleet tracking
+
+My newest project, started in December 2026. A customer places an order, the system finds a nearby rider, and the customer follows the delivery live on a map. It runs locally and has no public demo, because the full stack needs about 4 GB of memory.
+
+[High-level design](https://github.com/zarishnasir123/TrackPulse/blob/main/docs/high-level-design.md) · [Low-level design](https://github.com/zarishnasir123/TrackPulse/blob/main/docs/low-level-design.md) · [What I learned](https://github.com/zarishnasir123/TrackPulse/blob/main/docs/what-i-learned.md) · [Screenshots](https://github.com/zarishnasir123/TrackPulse/tree/main/docs/screenshots) · [Source](https://github.com/zarishnasir123/TrackPulse)<br/>
+`Python` `Django` `PostgreSQL` `Kafka` `Redis` `Django Channels` `React + TypeScript`
+
+- **Transactional outbox:** order and delivery events are saved in the same PostgreSQL transaction as the data, then a worker publishes them to Kafka, so they are not lost if Kafka is down
+- **Duplicate-safe consumers:** each consumer group records handled business events in the same transaction as its work, so a repeated event is skipped
+- **Failure handling:** failed events are retried, then moved to a dead-letter topic, where an admin can replay them
+- **Live tracking:** rider positions go through Kafka and Redis to the customer's map over WebSockets
+- **Safe rider assignment:** row locks and partial unique constraints stop a rider from being reserved for two orders at once
+- **481 backend test cases**, including race tests with real threads
+
+<img src="https://raw.githubusercontent.com/zarishnasir123/TrackPulse/main/docs/screenshots/01-hero-live-tracking.jpg" width="100%" alt="TrackPulse live tracking page with the rider's route on a map and the delivery steps" />
 
 ### [BugNova](https://github.com/zarishnasir123/bugnova): bug triage and release readiness
 
@@ -74,12 +94,16 @@ A deployed Django app for saving, organizing and sharing links, with the same fe
 
 ## Backend engineering in practice
 
-| Area | Applied in BugNova and BookMark |
-|---|---|
-| Auth and access | JWT, refresh rotation, token blacklisting, project-level RBAC |
-| Data and consistency | Relational modelling, database constraints, transactions, row locks |
-| API quality | Input validation, consistent JSON errors, OpenAPI docs |
-| Delivery | Automated test suites and live deployments |
+| Area | What I applied | Where |
+|---|---|---|
+| Authentication | JWT, refresh token rotation, reuse protection | All three projects |
+| Access control | Role-based access | TrackPulse, BugNova |
+| Data and consistency | Relational modelling, database constraints, transactions | All three projects |
+| Concurrency | Row locks, tests with simultaneous requests or threads | TrackPulse, BugNova |
+| Event-driven messaging | Kafka, transactional outbox, idempotent consumers, dead-letter topics | TrackPulse |
+| API quality | Input validation, consistent JSON errors, API documentation | All three projects |
+| Testing | Automated backend test suites | All three projects |
+| Deployment | Live public demos | BugNova, BookMark |
 
 ## More projects
 
@@ -91,7 +115,7 @@ A deployed Django app for saving, organizing and sharing links, with the same fe
 
 JavaScript · TypeScript · React · React Native (Expo) · Tailwind CSS · HTML · CSS
 
-Used in [BugNova](https://github.com/zarishnasir123/bugnova)'s dashboard, [LawFlow](https://github.com/zarishnasir123/LawFlow), [BurgerBliss](https://github.com/zarishnasir123/BurgerBliss-), [BurgaBliss Mobile](https://github.com/zarishnasir123/BurgaBliss-Mobile-App) and [Pokémon Explorer](https://github.com/zarishnasir123/pokemon-explorer).
+Used in the [TrackPulse](https://github.com/zarishnasir123/TrackPulse) and [BugNova](https://github.com/zarishnasir123/bugnova) frontends, [LawFlow](https://github.com/zarishnasir123/LawFlow), [BurgerBliss](https://github.com/zarishnasir123/BurgerBliss-), [BurgaBliss Mobile](https://github.com/zarishnasir123/BurgaBliss-Mobile-App) and [Pokémon Explorer](https://github.com/zarishnasir123/pokemon-explorer).
 
 ## Currently exploring
 
