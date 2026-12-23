@@ -15,6 +15,8 @@ I build secure APIs, relational data models and reliable business workflows, wit
 
 I recently learned Apache Kafka by building [TrackPulse](https://github.com/zarishnasir123/TrackPulse), a delivery tracking platform that runs on a local three-broker cluster. It is my first event-driven project.
 
+I'm currently studying Django REST Framework (DRF).
+
 **Open to Backend Engineer, Backend Developer, Python/Django Developer and Associate Software Engineer roles.**
 
 ## Core stack
@@ -117,6 +119,7 @@ JavaScript · TypeScript · React · React Native (Expo) · Tailwind CSS · HTML
 
 Used in the [TrackPulse](https://github.com/zarishnasir123/TrackPulse) and [BugNova](https://github.com/zarishnasir123/bugnova) frontends, [LawFlow](https://github.com/zarishnasir123/LawFlow), [BurgerBliss](https://github.com/zarishnasir123/BurgerBliss-), [BurgaBliss Mobile](https://github.com/zarishnasir123/BurgaBliss-Mobile-App) and [Pokémon Explorer](https://github.com/zarishnasir123/pokemon-explorer).
 
-## Currently exploring
+## Currently learning
 
-`Django REST Framework` · `Docker` · `Redis caching and Celery` · `System design`
+**Studying now:** `Django REST Framework (DRF)`<br/>
+**Also exploring:** `Docker` · `Redis caching and Celery` · `System design`
