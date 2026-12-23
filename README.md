@@ -116,7 +116,7 @@ A deployed Django app for saving, organizing and sharing links, with the same fe
 | **Deployment and platforms** | alwaysdata, PythonAnywhere, Gunicorn, WhiteNoise, Supabase |
 | **Frontend** | JavaScript, TypeScript, React, React Native (Expo), Tailwind CSS, HTML, CSS |
 
-Frontend work is in the [TrackPulse](https://github.com/zarishnasir123/TrackPulse) and [BugNova](https://github.com/zarishnasir123/bugnova) frontends, [LawFlow](https://github.com/zarishnasir123/LawFlow), [BurgerBliss](https://github.com/zarishnasir123/BurgerBliss-), [BurgaBliss Mobile](https://github.com/zarishnasir123/BurgaBliss-Mobile-App) and [Pokémon Explorer](https://github.com/zarishnasir123/pokemon-explorer).
+Frontend tools used in the [TrackPulse](https://github.com/zarishnasir123/TrackPulse) and [BugNova](https://github.com/zarishnasir123/bugnova) frontends, [LawFlow](https://github.com/zarishnasir123/LawFlow), [BurgerBliss](https://github.com/zarishnasir123/BurgerBliss-), [BurgaBliss Mobile](https://github.com/zarishnasir123/BurgaBliss-Mobile-App) and [Pokémon Explorer](https://github.com/zarishnasir123/pokemon-explorer).
 
 ## Backend engineering in practice
 
